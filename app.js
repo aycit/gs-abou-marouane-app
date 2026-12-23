@@ -3,7 +3,7 @@
 
   const STORAGE_KEY = "school-payments-ui";
   const SUPABASE_URL = "https://ehxqfbufrtintjvjthjn.supabase.co";
-  const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_YvVLS4iiamI5MWgnjkn-Bw_ajP3Fa9g";
+  const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_yVvLS4iiamI5MWgnjkn-Bw_ajP3Fa9g";
   const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
   const localNow = new Date();
   const TODAY = new Date(localNow.getTime() - localNow.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
